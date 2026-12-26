@@ -7,7 +7,7 @@
 **Pure vanilla anarchy survival for Minecraft Java 1.21.x – 26.x.**
 No shops. No claims. No teleports. No rules.
 
-`warmbrew.ankitgupta.com.np`
+`play.dtempire.com`
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/flask-3.x-000000?logo=flask&logoColor=white)
@@ -76,7 +76,7 @@ Everything is optional and set through environment variables (Pterodactyl startu
 | `SERVER_PORT` / `PORT` | `25598` | Port to listen on |
 | `SECRET_KEY` | auto-generated into `.secret_key` | Signs session cookies. Set it explicitly if you run several instances |
 | `SITE_URL` | request host | Public URL, e.g. `https://your-domain`. Used for canonical links, Open Graph and the sitemap. **Recommended** |
-| `MC_HOST` | `warmbrew.ankitgupta.com.np` | Minecraft server to ping for live status |
+| `MC_HOST` | `play.dtempire.com` | Minecraft server to ping for live status |
 | `MC_PORT` | `25599` | Minecraft server port (from the domain's SRV record) |
 | `DISCORD_URL` | `https://discord.gg/53f9Dgat4U` | Discord invite link shown in the footer and home page |
 | `DATABASE_PATH` | `./warmbrew.db` | SQLite file for the forum |

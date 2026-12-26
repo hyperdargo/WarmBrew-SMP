@@ -7,7 +7,7 @@ Configuration is environment-only (all optional):
     SERVER_PORT / PORT   port to listen on (Pterodactyl sets SERVER_PORT)   default 25598
     SECRET_KEY           session signing key (auto-generated to .secret_key if unset)
     SITE_URL             public base URL, e.g. https://<your-website-domain> (canonical + sitemap)
-    MC_HOST / MC_PORT    Minecraft server to ping for live status            default warmbrew.ankitgupta.com.np:25599
+    MC_HOST / MC_PORT    Minecraft server to ping for live status            default play.dtempire.com:25599
     DISCORD_URL          Discord invite link                                   default https://discord.gg/53f9Dgat4U
     DATABASE_PATH        SQLite file for the forum                            default ./warmbrew.db
     COOKIE_SECURE=1      mark cookies Secure (only when served over HTTPS)
@@ -47,7 +47,7 @@ BASE_DIR = Path(__file__).resolve().parent
 STATIC_DIR = BASE_DIR / "static"
 DB_PATH = Path(os.environ.get("DATABASE_PATH", BASE_DIR / "warmbrew.db"))
 
-SERVER_IP = "warmbrew.ankitgupta.com.np"
+SERVER_IP = "play.dtempire.com"
 MC_HOST = os.environ.get("MC_HOST", SERVER_IP)
 MC_PORT = int(os.environ.get("MC_PORT", "25599"))
 DISCORD_URL = os.environ.get("DISCORD_URL", "https://discord.gg/53f9Dgat4U").strip()
